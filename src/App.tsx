@@ -32,6 +32,3 @@ function App() {
 }
 
 export default App;
-
-console.log(teste);
-let teste = x;
