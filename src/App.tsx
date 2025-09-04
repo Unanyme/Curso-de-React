@@ -33,5 +33,5 @@ function App() {
 
 export default App;
 
-const teste = 'teste';
 console.log(teste);
+let teste = x;
